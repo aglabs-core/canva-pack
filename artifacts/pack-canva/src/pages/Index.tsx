@@ -2,6 +2,8 @@ import { ArrowDown, Check, X, ShieldCheck, Zap, Infinity as InfinityIcon, Clock 
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { Marquee } from "@/components/Marquee";
 
+const SUPPORT_EMAIL = "suporte@lojalabs.com.br";
+
 const ALL_ARTS_POOL = [
   "https://udcsokdtdqqdnoqozbxh.supabase.co/storage/v1/object/public/heros-lp/canvapro/demais/1.png",
   "https://udcsokdtdqqdnoqozbxh.supabase.co/storage/v1/object/public/heros-lp/canvapro/demais/2.png",
@@ -359,7 +361,7 @@ const Index = () => {
             Explore todo o acervo, use os templates, veja se faz sentido para você…
           </p>
           <p>
-            Se por qualquer razão não ficou satisfeito, basta mandar um e-mail para (<a className="text-primary underline" href="mailto:suporte@agaf.store">suporte@afag.shop</a>) dentro de 7 dias e devolvemos 100% do seu dinheiro, sem perguntas.
+            Se por qualquer razão não ficou satisfeito, basta mandar um e-mail para (<a className="text-primary underline" href={`mailto:${SUPPORT_EMAIL}`}>{SUPPORT_EMAIL}</a>) dentro de 7 dias e devolvemos 100% do seu dinheiro, sem perguntas.
           </p>
           <p className="font-bold">Devolvemos cada centavo — sem burocracia.</p>
           <p className="text-sm uppercase tracking-widest text-cyan-glow">Acesso liberado com desconto especial!</p>
@@ -396,7 +398,7 @@ const Index = () => {
       <footer className="py-10 px-4 border-t border-border text-center text-sm text-muted-foreground space-y-2">
         <p className="font-bold text-foreground">Todos os direitos reservados</p>
         <p>Pack para Canva — 2026</p>
-        <p>Suporte: <a href="mailto:suporte@agaf.store" className="text-primary">suporte@afag.shop</a></p>
+        <p>Suporte: <a href={`mailto:${SUPPORT_EMAIL}`} className="text-primary">{SUPPORT_EMAIL}</a></p>
         <div className="flex items-center justify-center gap-2 pt-2">
           <Clock size={14} /><span>Liberação imediata após o pagamento</span>
         </div>
